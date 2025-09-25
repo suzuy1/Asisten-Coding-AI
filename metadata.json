@@ -1,0 +1,5 @@
+{
+  "name": "Asisten Coding AI",
+  "description": "Chatbot bertenaga AI yang dirancang untuk membantu developer dengan pertanyaan seputar coding. Memberikan penjelasan, cuplikan kode, dan solusi dalam antarmuka percakapan real-time.",
+  "requestFramePermissions": []
+}
