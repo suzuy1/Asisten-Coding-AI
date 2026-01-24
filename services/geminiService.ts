@@ -12,7 +12,7 @@ const ai = new GoogleGenAI({ apiKey: API_KEY });
 
 export function createChatSession(history?: Content[]): Chat {
   const chat: Chat = ai.chats.create({
-    model: 'gemini-2.5-flash',
+    model: 'gemini-3-flash-preview',
     history: history || [],
     config: {
       systemInstruction: SYSTEM_INSTRUCTION,
